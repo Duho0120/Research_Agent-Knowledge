@@ -1,0 +1,38 @@
+{
+  "project_id": "demo-rag",
+  "experiment_id": "rag",
+  "round_id": "review-1",
+  "objective": "답변의 근거 지지율 개선",
+  "current_axis": "검색 문서 수 확대",
+  "success_criterion": "근거 지지율과 정답률 및 지연 시간",
+  "provenance": "설계 검토용 가상 사례 — 실제 실험 로그·성과 아님",
+  "constraints": [
+    "기존 실험 상태 변경 금지",
+    "데이터·평가 조건 변경은 별도 판단"
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "statement": "문서 수를 늘린 후보에서 무관한 인용이 증가한 것으로 기록됨",
+      "source_ref": "synthetic://rag/observation-1",
+      "status": "reported"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "kind": "knowledge",
+      "unknown": "검색 문서의 관련성·배치와 주장 지지 평가 방법의 적용 한계",
+      "decision": "문서 수 확대를 계속할지 근거 선별을 보완할지",
+      "why_now": "다음 실험의 변경 대상을 정하기 전에 이 불확실성을 해소해야 함",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [
+        "문서 수 확대 유지",
+        "근거 선별 보완"
+      ],
+      "required_context": []
+    }
+  ]
+}

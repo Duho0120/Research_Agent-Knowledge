@@ -1,0 +1,286 @@
+[
+  {
+    "id": "label_smoothing",
+    "aliases": [
+      "라벨 스무딩",
+      "레이블 스무딩",
+      "라벨 평활화",
+      "label smoothing"
+    ],
+    "english": [
+      "label smoothing"
+    ],
+    "specific": true
+  },
+  {
+    "id": "accuracy",
+    "aliases": [
+      "정확도",
+      "accuracy"
+    ],
+    "english": [
+      "accuracy"
+    ],
+    "specific": false
+  },
+  {
+    "id": "results",
+    "aliases": [
+      "실험 결과",
+      "실험결과",
+      "성능 비교",
+      "성능비교",
+      "experimental results",
+      "baseline"
+    ],
+    "english": [
+      "results",
+      "experiment",
+      "baseline",
+      "performance"
+    ],
+    "specific": false
+  },
+  {
+    "id": "limitations",
+    "aliases": [
+      "한계점",
+      "한계",
+      "제약",
+      "limitations"
+    ],
+    "english": [
+      "limitations",
+      "limited",
+      "limitation",
+      "restrict",
+      "constraint"
+    ],
+    "specific": false
+  },
+  {
+    "id": "learning_rate",
+    "aliases": [
+      "학습률",
+      "learning rate"
+    ],
+    "english": [
+      "learning rate"
+    ],
+    "specific": true
+  },
+  {
+    "id": "warmup",
+    "aliases": [
+      "워밍업",
+      "웜업",
+      "warmup",
+      "warm up"
+    ],
+    "english": [
+      "warmup",
+      "warm up"
+    ],
+    "specific": true
+  },
+  {
+    "id": "optimizer",
+    "aliases": [
+      "옵티마이저",
+      "최적화기",
+      "최적화 알고리즘",
+      "optimizer",
+      "adam"
+    ],
+    "english": [
+      "optimizer",
+      "adam",
+      "optimization"
+    ],
+    "specific": true
+  },
+  {
+    "id": "positional_encoding",
+    "aliases": [
+      "위치 인코딩",
+      "위치인코딩",
+      "위치 부호화",
+      "positional encoding"
+    ],
+    "english": [
+      "positional encoding",
+      "position encoding",
+      "sinusoidal"
+    ],
+    "specific": true
+  },
+  {
+    "id": "self_attention",
+    "aliases": [
+      "셀프 어텐션",
+      "자기 주의",
+      "자기주의",
+      "self attention",
+      "self-attention"
+    ],
+    "english": [
+      "self attention"
+    ],
+    "specific": true
+  },
+  {
+    "id": "multihead",
+    "aliases": [
+      "멀티헤드",
+      "다중 헤드",
+      "multi head",
+      "multi-head"
+    ],
+    "english": [
+      "multi head"
+    ],
+    "specific": true
+  },
+  {
+    "id": "dropout",
+    "aliases": [
+      "드롭아웃",
+      "dropout"
+    ],
+    "english": [
+      "dropout"
+    ],
+    "specific": true
+  },
+  {
+    "id": "regularization",
+    "aliases": [
+      "정규화 기법",
+      "과적합 방지",
+      "regularization"
+    ],
+    "english": [
+      "regularization",
+      "dropout",
+      "label smoothing"
+    ],
+    "specific": true
+  },
+  {
+    "id": "complexity",
+    "aliases": [
+      "계산 복잡도",
+      "계산복잡도",
+      "complexity"
+    ],
+    "english": [
+      "complexity"
+    ],
+    "specific": true
+  },
+  {
+    "id": "reproducibility",
+    "aliases": [
+      "재현성",
+      "재현 조건",
+      "reproducibility"
+    ],
+    "english": [
+      "reproducibility",
+      "code",
+      "training",
+      "configuration"
+    ],
+    "specific": false
+  },
+  {
+    "id": "code",
+    "aliases": [
+      "코드 공개",
+      "소스 공개",
+      "구현체",
+      "소스코드",
+      "source code",
+      "github"
+    ],
+    "english": [
+      "code",
+      "github",
+      "implementation"
+    ],
+    "specific": true
+  },
+  {
+    "id": "references",
+    "aliases": [
+      "참고문헌",
+      "인용문헌",
+      "bibliography",
+      "references"
+    ],
+    "english": [
+      "references"
+    ],
+    "specific": false
+  },
+  {
+    "id": "training",
+    "aliases": [
+      "훈련 설정",
+      "학습 설정",
+      "훈련 조건",
+      "training"
+    ],
+    "english": [
+      "training"
+    ],
+    "specific": false
+  },
+  {
+    "id": "bleu",
+    "aliases": [
+      "번역 품질",
+      "번역품질",
+      "bleu"
+    ],
+    "english": [
+      "bleu"
+    ],
+    "specific": false
+  },
+  {
+    "id": "attention",
+    "aliases": [
+      "어텐션",
+      "attention"
+    ],
+    "english": [
+      "attention"
+    ],
+    "specific": false
+  },
+  {
+    "id": "batch",
+    "aliases": [
+      "배치 크기",
+      "배치크기",
+      "batch size"
+    ],
+    "english": [
+      "batch size"
+    ],
+    "specific": true
+  },
+  {
+    "id": "heads",
+    "aliases": [
+      "헤드 수",
+      "헤드수",
+      "number of heads"
+    ],
+    "english": [
+      "heads"
+    ],
+    "specific": true
+  }
+]

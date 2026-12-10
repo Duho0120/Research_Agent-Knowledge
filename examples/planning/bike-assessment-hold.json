@@ -1,0 +1,20 @@
+{
+  "decision": "hold",
+  "axis_action": "audit",
+  "target_axis": "validation_representativeness",
+  "rationale": "CV and historical submission ranking disagree, but that does not identify a cause. Paid model validation is blocked by authentication.",
+  "conditions": "2015 working-paper assumptions and transfer to weather/calendar features require source review.",
+  "cost_and_complexity": "No training now. After review, compare fixed candidates across chronological folds.",
+  "single_change": "Validation boundaries only; no simultaneous feature/model/weighting change.",
+  "comparison_condition_id": "bike-isolated-validation-proposal-v1",
+  "test": "Assess chronological fold representativeness and candidate ranking before claiming improvement.",
+  "success_if": "Representative comparison and uncertainty are recorded, not merely a lower CV score.",
+  "reject_if": "Future-target leakage, unmatched candidates, or inadequate temporal coverage.",
+  "return_condition": "Keep previous held axis and attempt history if the audit is not adopted.",
+  "alternatives": {
+    "keep_existing": "Keep held weighting axis and its history.",
+    "simpler_option": "Inspect saved residuals if available.",
+    "no_change": "Hold pending source and user-insight checks."
+  },
+  "user_direction_conflict": false
+}

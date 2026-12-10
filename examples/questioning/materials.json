@@ -1,0 +1,35 @@
+{
+  "project_id": "demo-materials",
+  "experiment_id": "materials",
+  "round_id": "review-1",
+  "objective": "전극 수명 개선",
+  "current_axis": "첨가제 농도 조정",
+  "success_criterion": "동일 온도·충방전 조건의 용량 유지율",
+  "provenance": "설계 검토용 가상 사례 — 실제 실험 로그·성과 아님",
+  "constraints": [
+    "기존 실험 상태 변경 금지",
+    "데이터·평가 조건 변경은 별도 판단"
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "statement": "후보 농도에서 초기 용량은 높지만 반복 충방전 후 분산이 커짐",
+      "source_ref": "synthetic://materials/observation-1",
+      "status": "reported"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "kind": "knowledge",
+      "unknown": "농도 변화가 장기 열화와 측정 변동에 연결되는 메커니즘과 조건",
+      "decision": "농도 축을 유지할지 열화 원인 확인을 우선할지",
+      "why_now": "다음 실험의 변경 대상을 정하기 전에 이 불확실성을 해소해야 함",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [],
+      "required_context": []
+    }
+  ]
+}

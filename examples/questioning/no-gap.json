@@ -1,0 +1,22 @@
+{
+  "project_id": "demo-no-gap",
+  "experiment_id": "no-gap",
+  "round_id": "review-1",
+  "objective": "반응 수율 개선",
+  "current_axis": "촉매 비율 탐색",
+  "success_criterion": "고정 조건의 수율",
+  "provenance": "설계 검토용 가상 사례 — 실제 실험 로그·성과 아님",
+  "constraints": [
+    "기존 실험 상태 변경 금지",
+    "데이터·평가 조건 변경은 별도 판단"
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "statement": "현재 기록은 기존 계획과 양립함",
+      "source_ref": "synthetic://no-gap/observation-1",
+      "status": "reported"
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,68 @@
+{
+  "project_id": "demo-bike",
+  "experiment_id": "bike",
+  "round_id": "review-1",
+  "objective": "미래 구간 수요 예측 오차 감소",
+  "current_axis": "최근 데이터 가중치 조정",
+  "success_criterion": "고정된 시간 분할에서 RMSLE 비교",
+  "provenance": "설계 검토용 가상 사례 — 실제 실험 로그·성과 아님",
+  "constraints": [
+    "기존 실험 상태 변경 금지",
+    "데이터·평가 조건 변경은 별도 판단"
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "statement": "무작위 분할과 시간 분할에서 후보의 우열이 다르게 관찰됨",
+      "source_ref": "synthetic://bike/observation-1",
+      "status": "reported"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "kind": "knowledge",
+      "unknown": "시간 의존 데이터에서 검증 방식의 적용 조건과 편향 위험",
+      "decision": "가중치 탐색을 계속하기 전 검증 방식을 점검할 필요성",
+      "why_now": "다음 실험의 변경 대상을 정하기 전에 이 불확실성을 해소해야 함",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [
+        "현재 검증 유지",
+        "시간 순서 검증 보완"
+      ],
+      "required_context": []
+    },
+    {
+      "id": "G2",
+      "kind": "empirical",
+      "unknown": "동일한 시간 분할에서도 후보의 우열이 반복되는지",
+      "decision": "이번 데이터에서 최근 가중치 후보를 채택할지",
+      "why_now": "논문의 일반적 설명만으로 실제 후보의 우열을 결정할 수 없음",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [
+        "기존 후보 유지",
+        "가중치 후보 채택"
+      ],
+      "required_context": []
+    },
+    {
+      "id": "G3",
+      "kind": "state",
+      "unknown": "비교한 실행들의 분할 경계와 데이터 버전이 동일한지",
+      "decision": "현재 성능 차이를 비교 가능한 관찰로 사용할지",
+      "why_now": "실행 설정이 다르면 성능 차이의 해석이 달라짐",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [],
+      "required_context": [
+        "실행별 데이터 버전",
+        "실행별 분할 경계"
+      ]
+    }
+  ]
+}

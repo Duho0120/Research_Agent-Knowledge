@@ -1,0 +1,21 @@
+{
+  "project_id": "your-project",
+  "round_id": "next-round",
+  "experiment_id": "isolated-insight-preview",
+  "question": "Which reported method or failure condition can address the current experiment bottleneck?",
+  "objective": "Improve the existing task metric under the same comparison conditions",
+  "problem": "Replace with the actual observed bottleneck and user feedback",
+  "constraints": [
+    "Do not modify the running experiment",
+    "One primary change per proposed experiment",
+    "No execution without a separate user decision"
+  ],
+  "active_axis": "replace-with-current-axis",
+  "baseline": {
+    "description": "Replace with the current baseline and measured conditions"
+  },
+  "previous_attempts": [],
+  "user_insights": {
+    "status": "unknown"
+  }
+}

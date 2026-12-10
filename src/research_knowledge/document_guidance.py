@@ -1,0 +1,17 @@
+GUIDANCE = (
+ 'Write role-specific knowledge that can be reused, not generic status prose. '
+ 'Explain the actual mechanism and operational steps, applicable and excluded conditions, '
+ 'source findings and counterevidence. For experiment ideas identify the pipeline element, '
+ 'before/after change, differences from the source task, expected but unmeasured benefit, '
+ 'comparison and rejection criteria, and relation to prior attempts. '
+ 'Keep source statements, researcher adaptations, measured observations, causal hypotheses '
+ 'and next decisions distinct. Cite supplied sources and preserve all substantive conditions. '
+ 'Unknown information must remain unknown; unmeasured benefit is a question for an experiment, '
+ 'not automatically a reason to block an otherwise supported small trial. '
+ 'Define unfamiliar method names in plain language, including how the method operates and '
+ 'what is being weighted or combined. Label invented teaching examples as illustrative, '
+ 'never measured results. Reuse linked concept explanations rather than redefine the same '
+ 'term differently in each document. '
+ 'Use informative Korean headings and concrete declarative explanations; do not replace '
+ 'content with a glossary or a generic checked/verified message. '
+)

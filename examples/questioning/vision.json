@@ -1,0 +1,38 @@
+{
+  "project_id": "demo-vision",
+  "experiment_id": "vision",
+  "round_id": "review-1",
+  "objective": "야간 보행자 누락 감소",
+  "current_axis": "밝기 증강 강도 조정",
+  "success_criterion": "야간 recall과 주간 precision을 함께 확인",
+  "provenance": "설계 검토용 가상 사례 — 실제 실험 로그·성과 아님",
+  "constraints": [
+    "기존 실험 상태 변경 금지",
+    "데이터·평가 조건 변경은 별도 판단"
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "statement": "야간 누락은 줄었지만 주간 오탐이 증가한 것으로 기록됨",
+      "source_ref": "synthetic://vision/observation-1",
+      "status": "reported"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "kind": "knowledge",
+      "unknown": "조도 변화 대응 방법의 적용 조건과 성능 상충 요인",
+      "decision": "밝기 증강 축을 유지할지 다른 조도 대응 방법을 검토할지",
+      "why_now": "다음 실험의 변경 대상을 정하기 전에 이 불확실성을 해소해야 함",
+      "observation_ids": [
+        "O1"
+      ],
+      "alternatives": [
+        "증강 강도 조정 유지",
+        "다른 조도 대응 방법 검토"
+      ],
+      "required_context": []
+    }
+  ]
+}

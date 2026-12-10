@@ -1,0 +1,10 @@
+{
+  "experiment_id": "demo-trial-001",
+  "objective": "Reduce prediction error while preserving the existing validation split",
+  "question": "Which experimental evidence supports the proposed method, and which conditions differ from our setup?",
+  "feedback": "Compare reported results and limitations before proposing one controlled change.",
+  "current_method": "Existing baseline; supply actual model details before applying a proposal",
+  "validation": "Keep the baseline split and metric unchanged",
+  "tried": ["No paper-derived intervention has been tested yet"],
+  "constraints": ["One change at a time", "Do not change existing projects", "No automatic execution"]
+}
